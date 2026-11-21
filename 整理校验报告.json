@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-11-21T18:34:37+09:00",
+  "game_version": "1.17.0",
+  "language": "zh_Hans",
+  "translation_json_files": 1447,
+  "novel_files": 1443,
+  "names": 533,
+  "ui_paths": 7921,
+  "ui_source_rules": 8239,
+  "replacement_support_files": 9,
+  "repository_payload_files": 1456,
+  "payload_bytes": 19979539,
+  "manifest_hash": "ef765b33c219cbe964376cf642d328e3",
+  "source_manifest_hash": "a6643c36b3cc87950a0770929b09b3e3",
+  "replacement_hash_corrections": [
+    {
+      "file": "Button_Equipment.png",
+      "before": "7bd4357818c8af3014279469045225c7",
+      "after": "4badb508593ead6d313b3dd45d7e03cb"
+    },
+    {
+      "file": "Button_Equipment_On.png",
+      "before": "fcbe8f6495a3b552d866dee1c2ac39e9",
+      "after": "3c8b3b9d00a995f7f18c24c4723ad3c7"
+    },
+    {
+      "file": "Button_LevelSynchro.png",
+      "before": "6ec4873d369b88d5a717ee62ca6f735a",
+      "after": "7f22f97fe6126bf926c12e5f78ad6f73"
+    },
+    {
+      "file": "Button_LevelSynchro_On.png",
+      "before": "bf66f23eedb25547948cd0db6101e857",
+      "after": "53ced43d9b6447f8f5d69892861eb8fd"
+    },
+    {
+      "file": "Button_Party.png",
+      "before": "528aedfe9ecf695f479b78b562b17578",
+      "after": "5a77bcc41335acf9657fddaac80df545"
+    },
+    {
+      "file": "Button_Party_On.png",
+      "before": "a2c2ab637db5a37e29da4a3504b89a73",
+      "after": "cde35d2315742af96a98969d77503217"
+    }
+  ],
+  "translation_values_modified": false,
+  "all_json_valid_without_duplicate_keys": true,
+  "all_manifest_resource_hashes_verified": true,
+  "all_replacement_hashes_verified": true,
+  "all_copies_byte_verified": true,
+  "non_ui_files_matching_current_device": 1445,
+  "ui_selection": "Previously agreed full UI package; 7921 paths; excludes the separate confirmation-title hotfix.",
+  "story_selection": "Existing installed story text, including the earlier 66-file increment; no unmerged review candidates added.",
+  "story_review_status": "Contains existing community translations and earlier draft translations; not fully reviewed sentence by sentence.",
+  "full_game_visual_validation": false,
+  "requires_for_extended_ui_matching": "UIDumpMod 1.9.1 as already installed; plugin binaries are outside this text upload folder.",
+  "translation_source": "工作区/2026-11-21_1170新内容调查/设备测试缓存_本地优先增量",
+  "ui_source": "工作区/2026-11-21_1170新内容调查/精译复核与UI补抓_20261121/UI全量补漏_20261121/待安装增量",
+  "replacement_source_archive": "工作区/2026-11-21_1170新内容调查/参考仓库_b2941582329_20261120.zip",
+  "published": false
+}
