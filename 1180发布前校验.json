@@ -1,0 +1,53 @@
+{
+  "version": "1.18.0",
+  "source_commit": "2865bdab65a1846101bf77085e4f23bae05f4ce6",
+  "catalog_hash": "88be79836a27b16d34a5f53cb76a237c",
+  "asset_version": 14818,
+  "resource_version": 98,
+  "masterdata_sha256": "8e7946d38b5218e160186ddd330e110912f55278531ddc7b2ac39829dd58181a",
+  "new_characters": {
+    "アルバ": "阿尔芭",
+    "シュリ": "舒莉"
+  },
+  "approved_review_batches": 128,
+  "approved_review_entries": 2100,
+  "review_entries_by_kind": {
+    "names": 11,
+    "ui": 142,
+    "static": 352,
+    "story": 1595
+  },
+  "two_pass_ai_reviewed": true,
+  "human_reviewed": false,
+  "repaired_entries": 29,
+  "story_assets_updated": 38,
+  "new_story_files": 37,
+  "changed_story_files": 1,
+  "story_original_keys_existing": 100,
+  "ui_bundles_verified": 20,
+  "static_references_verified": 788,
+  "ui_references_verified": 937,
+  "added_counts": {
+    "names_added": 11,
+    "static_added": 519,
+    "story_added": 1595,
+    "ui_added": 623
+  },
+  "ui_existing_preserved": 312,
+  "ui_rewordings_not_applied": 162,
+  "novel_files": 1480,
+  "ui_paths": 8537,
+  "ui_rules": 8862,
+  "static_tables": 153,
+  "names": 544,
+  "translation_files": 1493,
+  "manifest_hashes": {
+    "names": "b880b84c23b2b1d10867c0d77cc69264",
+    "static": "ad148c97f2484714f5a15890aa419dab",
+    "ui_texts": "0deea2ba9a9acc6e4c246fc42b30df9d"
+  },
+  "manifest_hash": "083624665724b3a7436ad4c9145f6024",
+  "previous_translations_preserved": true,
+  "missing_reviewed_keys": 0,
+  "release_ready": true
+}

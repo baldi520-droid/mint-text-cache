@@ -24079,5 +24079,1860 @@
   },
   "Tab_LimitBreak/Layout/Top/Set_LimitBreak_Help/TextTitle": {
     "限界突破\nボーナス": "突破\n奖励"
+  },
+  "old_Thumbnail_SDChara_Expedition/Thumbnail_SDChara/RootUI/Contents/Set/NotPossible/Label/Text": {
+    "出撃制限": "出击限制"
+  },
+  "old_Thumbnail_SDChara_Expedition/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "List_Stage/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Stage/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Stage/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Stage/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Stage/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Stage/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Thumbnail_SDChara_Party/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/ButtonL/SpecialEffectSwitchButton/H4_Line/TextTitle": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party04/Party04/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party10/Party10/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party06/Party06/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party08/Party08/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party09/Party09/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party03/Party03/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party02/Party02/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party05/Party05/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party07/Party07/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_PartyTop/Party/Party01/Party01/Thumbnail_SDChara/RootUI/Contents/Set/Front/Upper/SpecialEffect/Text": {
+    "特効": "特效"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Layout/Label_SpecialEffect/Pos/Text": {
+    "特効": "特效"
+  },
+  "List_Stage/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Stage/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Stage/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Stage/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Stage/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Stage/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_L/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item5/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Next_R/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item2/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_R/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item3/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/Prev_L/Anim/Basic/Drop/Item1/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item6/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/StageArea/RootUI/List_Stage/Anim/Basic/Drop/Item4/RootUI/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/Item/Thumbnail_Item_Value/Waiting/Button/RootUI/Fade/State/Label_SkipTime/Text": {
+    "1時間": "1小时"
+  },
+  "Scene_IdleExplorationTop/Right/Log/Anim/Pos/New/Layout/Text1": {
+    "一二三四五六七八九十一二三四五六\n２行目ダミーテキスト何かを獲得。\n３行目ダミーテキスト何かを獲得。\n４行目ダミーテキスト何かを獲得。\n５行目ダミーテキスト何かを獲得。\n６行目ダミーテキスト何かを獲得。": "一二三四五六七八九十一二三四五六\n第２行占位文本，获得了某物。\n第３行占位文本，获得了某物。\n第４行占位文本，获得了某物。\n第５行占位文本，获得了某物。\n第６行占位文本，获得了某物。"
+  },
+  "Scene_IdleExplorationTop/Right/Log/Anim/Pos/Layout/Text2": {
+    "一二三四五六七八九十一二三四五六\n２行目ダミーテキスト何かを獲得。\n３行目ダミーテキスト何かを獲得。\n４行目ダミーテキスト何かを獲得。\n５行目ダミーテキスト何かを獲得。\n６行目ダミーテキスト何かを獲得。": "一二三四五六七八九十一二三四五六\n第２行占位文本，获得了某物。\n第３行占位文本，获得了某物。\n第４行占位文本，获得了某物。\n第５行占位文本，获得了某物。\n第６行占位文本，获得了某物。"
+  },
+  "Scene_IdleExplorationTop/Right/Log/Anim/Pos/Layout/Text3": {
+    "一二三四五六七八九十一二三四五六\n２行目ダミーテキスト何かを獲得。\n３行目ダミーテキスト何かを獲得。\n４行目ダミーテキスト何かを獲得。\n５行目ダミーテキスト何かを獲得。\n６行目ダミーテキスト何かを獲得。": "一二三四五六七八九十一二三四五六\n第２行占位文本，获得了某物。\n第３行占位文本，获得了某物。\n第４行占位文本，获得了某物。\n第５行占位文本，获得了某物。\n第６行占位文本，获得了某物。"
+  },
+  "Scene_IdleExplorationTop/Right/Log/Mask/LogTextAnimation": {
+    "\n一二三四五六七八九十一二三四五六\n２行目ダミーテキスト何かを獲得。\n３行目ダミーテキスト何かを獲得。\n４行目ダミーテキスト何かを獲得。\n５行目ダミーテキスト何かを獲得。\n６行目ダミーテキスト何かを獲得。\n一二三四五六七八九十一二三四五六\n２行目ダミーテキスト何かを獲得。\n３行目ダミーテキスト何かを獲得。\n４行目ダミーテキスト何かを獲得。": "\n一二三四五六七八九十一二三四五六\n第２行占位文本。获得了某物。\n第３行占位文本。获得了某物。\n第４行占位文本。获得了某物。\n第５行占位文本。获得了某物。\n第６行占位文本。获得了某物。\n一二三四五六七八九十一二三四五六\n第２行占位文本。获得了某物。\n第３行占位文本。获得了某物。\n第４行占位文本。获得了某物。"
+  },
+  "Scene_IdleExplorationTop/Right/Log/Mask/LogText": {
+    "一二三四五六七八九十一二三四五六\n２行目ダミーテキスト何かを獲得。\n３行目ダミーテキスト何かを獲得。\n４行目ダミーテキスト何かを獲得。\n５行目ダミーテキスト何かを獲得。\n６行目ダミーテキスト何かを獲得。\n一二三四五六七八九十一二三四五六\n２行目ダミーテキスト何かを獲得。\n３行目ダミーテキスト何かを獲得。\n４行目ダミーテキスト何かを獲得。": "一二三四五六七八九十一二三四五六\n第２行占位文本。获得了某物。\n第３行占位文本。获得了某物。\n第４行占位文本。获得了某物。\n第５行占位文本。获得了某物。\n第６行占位文本。获得了某物。\n一二三四五六七八九十一二三四五六\n第２行占位文本。获得了某物。\n第３行占位文本。获得了某物。\n第４行占位文本。获得了某物。"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Text": {
+    "5日目": "第5天"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Text": {
+    "5日目": "第5天"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/DoNotHave/Text": {
+    "未所持": "未持有"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Equipped/Text": {
+    "装着中": "装备中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Text": {
+    "3日目": "第3天"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Text": {
+    "3日目": "第3天"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/Data/Text": {
+    "開催期間　2024/00/00 12:00 ～ 2024/00/00 12:00": "活动期间　2024/00/00 12:00 ～ 2024/00/00 12:00"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/Data/Text": {
+    "開催期間　2024/00/00 12:00 ～ 2024/00/00 12:00": "活动期间　2024/00/00 12:00 ～ 2024/00/00 12:00"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem11/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/Second/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Story/ScrollerV/DevContent/CellView/List_ExpeditionEventStory/Content/ClearSet/Title/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (1)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (2)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (4)/List_ExpeditionEventQuest/Content/ClearSet/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Event/Anime/First/ScrollerV/DevContent/CellView (3)/List_ExpeditionEventQuest/Content/ClearSet/FastReward/Thumbnail_ContentAllEffect/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem03/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem05/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Thumbnail/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_3/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_1/Thumbnail_ContentAll/RootUI/Fade/WeaponSkin/Thumbnail_WeaponSkin/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Content/Thumbnail_ContentAllEffect_2/Thumbnail_ContentAll/RootUI/Fade/COS/Thumbnail_Chara_COS/Waiting/Button/RootUI/Fade/State/Select/Label/Text": {
+    "選択中": "已选中"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Text": {
+    "2日目": "第2天"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem02/Frame/Text": {
+    "2日目": "第2天"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem13/Frame/Text": {
+    "7日目": "第7天"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem07/Frame/Text": {
+    "7日目": "第7天"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Text": {
+    "1日目": "第1天"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem01/Frame/Text": {
+    "1日目": "第1天"
+  },
+  "LoginBonus_1030007/UIGroup/FullScreenTouchArea/Next/Text_Over": {
+    "確認して次へ": "确认并继续"
+  },
+  "LoginBonus_1030007/UIGroup/FullScreenTouchArea/Next/Text": {
+    "確認して次へ": "确认并继续"
+  },
+  "LoginBonus_1500012/UIGroup/FullScreenTouchArea/Next/Text": {
+    "確認して次へ": "确认并继续"
+  },
+  "LoginBonus_1500012/UIGroup/FullScreenTouchArea/Next/Text_Over": {
+    "確認して次へ": "确认并继续"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Text": {
+    "4日目": "第4天"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem04/Frame/Text": {
+    "4日目": "第4天"
+  },
+  "LoginBonus_1030007/UIGroup/RootUI/BonusItem/Group_U/BonusItem12/Frame/Text": {
+    "6日目": "第6天"
+  },
+  "LoginBonus_1500012/UIGroup/RootUI/BonusItem/Group_T/BonusItem06/Frame/Text": {
+    "6日目": "第6天"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Content/ClearSet/Title/Box/Text": {
+    "報酬": "奖励"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Content/ClearSet/Title/Box/Text": {
+    "報酬": "奖励"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView (1)/List_HuntEventQuest/Button_Select/RootUI/Parts/Text": {
+    "挑戦": "挑战"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/ScrollerV/DevContent/CellView/List_HuntEventQuest/Button_Select/RootUI/Parts/Text": {
+    "挑戦": "挑战"
+  },
+  "Scene_WorldDropEventTop/ContentsL/Date/Value": {
+    "2000/01/01　～　2000/01/01　23:59まで": "2000/01/01　～　2000/01/01　23:59为止"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/Info/AreaInfo/AreaDetail/H5/TextTitle": {
+    "イベント効果": "活动效果"
+  },
+  "Scene_WorldDropEventTop/ContentsL/Date/Text": {
+    "期間限定:": "限时："
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/Info/AreaInfo/AreaDetail/SimpleScroller/ScrollView/Viewport/Content/List_EventEffect_QuestDetail/System/Text": {
+    "一二三四五六七八九十一二三四五六七八九十一二": "一二三四五六七八九十一二三四五六七八九十一二"
+  },
+  "Scene_HuntEventTop/ContentsR/Content/Anim/List_Boss/Info/AreaInfo/AreaDetail/None/TextEmpty": {
+    "イベント効果が解放されていません。": "尚未解锁活动效果。"
+  },
+  "Thumbnail_SDChara_Party/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party03/Party03/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party06/Party06/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party05/Party05/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party08/Party08/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party09/Party09/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party04/Party04/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party07/Party07/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party02/Party02/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party10/Party10/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "Scene_PartyTop/Party/Party01/Party01/Thumbnail_SDChara/RootUI/Contents/Set/Front/Lower/ManaType/SpriteManaType_M/TextLabel": {
+    "情熱": "热情"
+  },
+  "List_Count/Count/Title/Text_1": {
+    "獲得数": "获得数量"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/ScrollerV/DevContent/CellView/List_Count/Count/Title/Text_1": {
+    "獲得数": "获得数量"
+  },
+  "Scene_PartyTop/PositionChange/ButtonSet/Button_CharaChange/RootUI/Parts/Text": {
+    "変更": "更换"
+  },
+  "Scene_PartyTop/SupportBalloon/Pos/SupportBalloon/List_Support/H5/TextTitle": {
+    "石化耐性": "石化抗性",
+    "攻撃力": "攻击力",
+    "防御力": "防御力",
+    "喪失耐性": "丧失抗性",
+    "凍結耐性": "冻结抗性",
+    "魅了耐性": "魅惑抗性",
+    "炎上耐性": "灼烧抗性",
+    "麻痺耐性": "麻痹抗性"
+  },
+  "Scene_PartyTop/ButtonR/ManaGemArea/Thumbnail_Category_ManaGem/RootUI/Base/Active/Set/Mana/TextLayout/TextLabel": {
+    "マナ": "玛那"
+  },
+  "Scene_PartyTop/PositionChange/ButtonSet/Button_CharaEnhance/RootUI/Parts/Text": {
+    "強化": "强化"
+  },
+  "Scene_PartyTop/PositionChange/ButtonSet/Button_EquipmentChange/RootUI/Parts/Text": {
+    "装備": "装备"
+  },
+  "Scene_PartyTop/PositionChange/ButtonSet/Button_PositionChange/RootUI/Parts/Text": {
+    "移動": "移动"
+  },
+  "Scene_PartyTop/ButtonL/SpecialEffectSwitchButton/ButtonSpecialEffect2/RootUI/Parts/Frame_Select/Label/Text": {
+    "表示中": "显示中"
+  },
+  "Scene_PartyTop/ButtonL/SpecialEffectSwitchButton/ButtonSpecialEffect1/RootUI/Parts/Frame_Select/Label/Text": {
+    "表示中": "显示中"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/TabH_Two/Tab2/Button_Tab/RootUI/Parts/Text": {
+    "個人": "个人"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/TabH_Two/Tab2/Selected_Tab/Text": {
+    "個人": "个人"
+  },
+  "Scene_WorldDropEventTop/ContentsL/Chara/Set_Ballonon/Balloon_Serif_U/Box/Text": {
+    "一二三四五六七八九十一二\n一二三四五六七八九十一二": "一二三四五六七八九十一二\n一二三四五六七八九十一二"
+  },
+  "Scene_WorldDropEventTop/ContentsL/Chara/Set_Ballonon/Balloon_Serif_T/Box/Text": {
+    "一三四五六七八九十一三四五\n一三四五六七八九十一三四五\n一三四五六七八九十一三四五": "一三四五六七八九十一三四五\n一三四五六七八九十一三四五\n一三四五六七八九十一三四五"
+  },
+  "Scene_WorldDropEventTop/ContentsL/Chara/Set_Ballonon/Balloon_Serif_L/Box/Text": {
+    "一二三四五六七八九十\n一二三四五六七": "一二三四五六七八九十\n一二三四五六七"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/Iinformation/Text_1": {
+    "※全ユーザー報酬は1時間毎に獲得数を更新します。\r\n※全ユーザー報酬はイベント終了後に配布します。": "※全体玩家奖励的获得数量每1小时更新一次。\r\n※全体玩家奖励将在活动结束后发放。"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/TotalCount/Box/TextTitle": {
+    "総獲得数": "累计获得数量"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/Iinformation/Text_2": {
+    "イベントアイテムを1個以上獲得している方が対象となります。": "获得至少1个活动道具的玩家符合奖励领取条件。"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/TabH_Two/Tab1/Selected_Tab/Text": {
+    "全ユーザー": "所有用户"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/TabH_Two/Tab1/Button_Tab/RootUI/Parts/Text": {
+    "全ユーザー": "所有用户"
+  },
+  "Scene_WorldDropEventTop/ContentsR/Content/Anim/List/TotalCount/Box/Content/Text": {
+    "個": "个"
   }
 }
